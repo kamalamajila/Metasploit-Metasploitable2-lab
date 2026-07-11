@@ -16,6 +16,22 @@ This lab walks through a full mini pentest cycle:
 
 > IP addresses in screenshots and notes have been redacted/replaced with placeholders (`TARGET_IP`, `ATTACKER_IP`) since this was run on a local NAT'd VMware network.
 
+## Highlights
+
+**Recon — nmap scan revealing the target's open services:**
+
+![nmap scan](docs/images/13-nmap-scan.png)
+
+**Exploit match — vsFTPd 2.3.4 backdoor found via searchsploit:**
+
+![searchsploit vsftpd](docs/images/18-searchsploit-vsftpd.png)
+
+**Success — Meterpreter session opened, root filesystem listed:**
+
+![exploit success](docs/images/10-exploit-success-meterpreter.png)
+
+Full step-by-step writeup with all 19 screenshots: [docs/walkthrough.md](docs/walkthrough.md)
+
 ## Repo structure
 
 ```
